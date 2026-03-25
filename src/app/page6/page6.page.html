@@ -1,0 +1,74 @@
+<ion-content class="no-scroll">
+
+  <!-- Wrapper -->
+  <div class="register-container">
+    <!-- Logo -->
+    <div class="logo">
+      <div class="circle"></div>
+      <div class="brand">Live Green</div>
+    </div>
+     <img 
+  src="assets/lg.jpg" 
+  alt="OTP Illustration" 
+  class="otp-illustration" 
+  style="
+    width: 120px; 
+    height: 120px; 
+    border-radius: 50%; 
+    display: block; 
+    margin: 0 auto; 
+    object-fit: cover;
+  ">
+
+    <!-- Title -->
+    <h2 class="title">Register Now!</h2>
+    <p class="subtitle">Enter your information below</p>
+
+    <!-- Form -->
+    <form class="form-container">
+      <ion-item class="input-group">
+        <ion-label position="stacked">Name</ion-label>
+        <ion-input value="" placeholder="Enter your full name"></ion-input>
+      </ion-item>
+
+      <ion-item class="input-group">
+        <ion-label position="stacked">Email Address</ion-label>
+        <ion-input type="email" value="" placeholder="Enter your email"></ion-input>
+      </ion-item>
+
+      <ion-item class="input-group">
+        <ion-label position="stacked">Mobile Number</ion-label>
+        <ion-input type="tel" value="" placeholder="Enter your mobile number"></ion-input>
+      </ion-item>
+
+      <ion-item class="input-group">
+        <ion-label position="stacked">Date of Birth</ion-label>
+        <ion-input type="date" value=""></ion-input>
+      </ion-item>
+
+      <!-- Gender -->
+      <div class="gender">
+        <p>Gender</p>
+        <ion-radio-group value="male">
+          <ion-item lines="none">
+            <ion-radio slot="start" value="male" color="primary"></ion-radio>
+            <ion-label>Male</ion-label>
+          </ion-item>
+          <ion-item lines="none">
+            <ion-radio slot="start" value="female"></ion-radio>
+            <ion-label>Female</ion-label>
+          </ion-item>
+        </ion-radio-group>
+      </div>
+
+      <!-- Register Button -->
+      <ion-button expand="block" class="register-btn"routerLink="/page7">Register</ion-button>
+    </form>
+
+    <!-- Login Link -->
+    <div class="login-link">
+      Already a member? <a href="/login" routerLink="/page5login">Login</a>
+    </div>
+  </div>
+
+</ion-content>

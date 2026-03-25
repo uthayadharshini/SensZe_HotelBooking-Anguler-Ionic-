@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+.new-password-page {
+  --background: #ffffff;
+  font-family: "Poppins", sans-serif;
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 24px;
+    text-align: center;
+
+    h2 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #2d2d2d;
+      margin-top: 40px;
+      letter-spacing: 0.5px;
+    }
+
+    p {
+      font-size: 15px;
+      color: #6c6c6c;
+      margin-top: 10px;
+      line-height: 1.5;
+      max-width: 320px;
+    }
+
+    .password-illustration {
+      width: 100%;
+      max-width: 260px;
+      margin-top: 35px;
+      margin-bottom: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .input-item {
+      width: 100%;
+      max-width: 340px;
+      border: 1px solid #d8d8d8;
+      border-radius: 12px;
+      margin-bottom: 18px;
+      --background: #fdfdfd;
+      transition: all 0.3s ease;
+
+      ion-input {
+        padding-left: 12px;
+        font-size: 15px;
+        font-weight: 500;
+        color: #333;
+      }
+
+      ion-icon {
+        font-size: 20px;
+        color: #888;
+        margin-right: 10px;
+      }
+
+      &:focus-within {
+        border-color: #5a6cf3;
+        box-shadow: 0 0 8px rgba(90, 108, 243, 0.2);
+        ion-icon {
+          color: #5a6cf3;
+        }
+      }
+    }
+
+    .save-btn {
+      margin-top: 25px;
+      height: 50px;
+      border-radius: 12px;
+      font-weight: 600;
+      --background: linear-gradient(135deg, #5a6cf3, #7b8af9);
+      box-shadow: 0 4px 12px rgba(90, 108, 243, 0.3);
+      font-size: 1rem;
+      letter-spacing: 0.3px;
+      width: 100%;
+      max-width: 340px;
+    }
+
+    .back-icon {
+      font-size: 24px;
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      color: #444;
+      transition: color 0.3s ease;
+    }
+
+    .back-icon:hover {
+      color: #5a6cf3;
+    }
+  }
+
+  /* Tablet and desktop view */
+  @media (min-width: 768px) {
+    .container {
+      padding: 70px 100px;
+
+      h2 {
+        font-size: 28px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+
+      .input-item {
+        max-width: 380px;
+      }
+
+      .save-btn {
+        max-width: 380px;
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "mywork",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

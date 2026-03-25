@@ -1,0 +1,83 @@
+.onboarding-page {
+  background: #fff;
+  height: 100%;
+  width: 100%;
+  position: relative;
+
+  .image {
+    width: 100%;
+    height: 70vh; /* ← increased image height so it reaches up to the content */
+    overflow: hidden;
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .content {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.95); /* Slight transparency */
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    padding: 15px;
+    text-align: center;
+
+    /* Reduce vertical size so image shows behind the text */
+    max-height: 30%; /* content takes only 30% of screen height */
+
+    h2 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 10px;
+    }
+
+    .actions {
+      display: flex;
+      justify-content: space-between;
+
+      ion-button {
+        font-size: 14px;
+        font-weight: 500;
+
+        &.next {
+          --background: #28a745; /* green button */
+          --color: #fff;
+        }
+
+        &.skip {
+          --background: transparent;
+          --color: #333;
+        }
+      }
+    }
+
+    .indicator {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 5px;
+
+      .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #d9d9d9;
+        margin: 0 4px;
+
+        &.active {
+          width: 20px;
+          border-radius: 10px;
+          background: #4a6cf7;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+.splash-screen {
+  /* Make ion-content full height and center content */
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center;     /* vertical center */
+  height: 100vh;           /* full viewport height */
+  width: 100%;
+  background-color: #fff;
+
+  .logo-container {
+    display: flex;
+    flex-direction: column; /* stack circle above text */
+    align-items: center;
+    justify-content: center;
+
+    .circle {
+      width: 60px;
+      height: 60px;
+      border: 4px solid #5A62F3;
+      border-top-color: transparent;
+      border-right-color: transparent;
+      border-radius: 50%;
+      margin-bottom: 20px;
+      animation: spin 1s linear infinite;
+    }
+
+    .logo-text {
+      font-size: 28px;
+      color: #5A62F3;
+      font-weight: bold;
+      text-align: center;
+    }
+  }
+}
+
+

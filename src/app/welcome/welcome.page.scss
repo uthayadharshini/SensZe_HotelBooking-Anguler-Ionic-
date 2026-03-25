@@ -1,0 +1,91 @@
+.welcome-page {
+  --background: #eef0f6;
+  font-family: "Poppins", sans-serif;
+}
+
+/* FULL SCREEN WRAPPER */
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  text-align: center;
+}
+
+/* IMAGE CARD — BIGGER */
+.image-card {
+  background: #ffffff;
+  border-radius: 34px;
+  padding: 24px;
+  width: 100%;
+  max-width: 380px;        /* 🔥 increased */
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.14);
+  margin-bottom: 30px;
+}
+
+/* GRID */
+.grid {
+  display: flex;
+  gap: 12px;               /* 🔥 more spacing */
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.grid img {
+  width: 100%;
+  height: 135px;           /* 🔥 increased image height */
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+/* DOTS */
+.dots {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.dots span {
+  width: 10px;
+  height: 10px;
+}
+
+.dots .active {
+  width: 22px;
+}
+
+/* TEXT — BIGGER */
+h1 {
+  font-size: 2rem;         /* 🔥 bigger */
+  font-weight: 700;
+  line-height: 1.35;
+  margin-bottom: 16px;
+}
+
+/* SUBTITLE */
+.subtitle {
+  font-size: 1.05rem;      /* 🔥 bigger */
+  color: #777;
+  margin-bottom: 36px;
+}
+
+/* BUTTON — BIGGER & BOLD */
+.start-btn {
+  width: 90%;
+  height: 64px;            /* 🔥 taller button */
+  border-radius: 22px;
+
+  --background: #1ea0ff;
+  --color: #ffffff;
+
+  font-size: 1.2rem;       /* 🔥 bigger text */
+  font-weight: 700;
+
+  box-shadow: 0 16px 30px rgba(30, 160, 255, 0.45);
+}

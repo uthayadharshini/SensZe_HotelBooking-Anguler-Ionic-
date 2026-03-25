@@ -1,0 +1,157 @@
+ion-content {
+  --background: #ffffff;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Logo section */
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  margin-bottom: 20px;
+
+  .circle {
+    width: 40px;
+    height: 40px;
+    border: 2.5px solid #3b82f6;
+    border-radius: 50%;
+    margin-right: 10px;
+  }
+
+  .brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #3b82f6;
+    letter-spacing: 0.5px;
+  }
+}
+
+/* Heading */
+.title {
+  text-align: center;
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  color: #000;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* Social buttons */
+.social-login {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+
+  ion-button {
+    --border-radius: 10px;
+    font-weight: 500;
+    text-transform: none;
+    height: 48px;
+    font-size: 0.95rem;
+    letter-spacing: 0.3px;
+  }
+
+  .google-btn {
+    --background: #ffffff;
+    --color: #000000;
+    border: 1px solid #ccc;
+    ion-icon {
+      color: #db4437;
+      margin-right: 6px;
+    }
+  }
+
+  .facebook-btn {
+    --background: #1877f2;
+    --color: #ffffff;
+    ion-icon {
+      color: #ffffff;
+      margin-right: 6px;
+    }
+  }
+}
+
+/* Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 0;
+
+  span {
+    flex: 1;
+    height: 1px;
+    background: #ddd;
+    margin: 0 8px;
+  }
+
+  p {
+    font-size: 0.85rem;
+    color: #777;
+    margin: 0;
+  }
+}
+
+/* Input groups */
+.input-group {
+  --background: #f7f7f7;
+  --border-radius: 10px;
+  margin-bottom: 18px;
+  height: 50px;
+
+  ion-input {
+    font-size: 0.95rem;
+    color: #222;
+  }
+
+  ion-icon {
+    color: #888;
+  }
+}
+
+/* Forgot Password */
+.forgot {
+  text-align: right;
+  margin: 10px 5px 20px 0;
+
+  a {
+    font-size: 0.85rem;
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+  }
+}
+
+/* Login button */
+.login-btn {
+  --background: #9196a0;
+  --color: #fefefe;
+  --border-radius: 10px;
+  margin-top: 5px;
+  height: 48px;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+/* Register */
+.register {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 0.9rem;
+  color: #444;
+
+  a {
+    color: #3b82f6;
+    font-weight: 600;
+    text-decoration: none;
+  }
+}

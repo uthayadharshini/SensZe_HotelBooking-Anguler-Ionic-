@@ -1,0 +1,90 @@
+.forgot-password-page {
+  --background: #ffffff;
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+
+    h2 {
+      font-size: 22px;
+      font-weight: 700;
+      color: #000;
+      margin-top: 40px;
+    }
+
+    p {
+      font-size: 14px;
+      color: #666;
+      margin-top: 8px;
+      line-height: 1.5;
+      max-width: 280px;
+    }
+
+    .option {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      border: 1px solid #e1e1e1;
+      border-radius: 12px;
+      padding: 15px;
+      margin-top: 20px;
+      transition: 0.3s ease;
+      ion-icon {
+        font-size: 22px;
+        color: #555;
+        margin-right: 15px;
+      }
+
+      &.selected {
+        border: 1.5px solid #5a6cf3;
+        background-color: #f6f7ff;
+        ion-icon {
+          color: #5a6cf3;
+        }
+      }
+
+      .method {
+        font-weight: 600;
+        font-size: 15px;
+        color: #222;
+      }
+
+      .detail {
+        font-size: 13px;
+        color: #777;
+      }
+    }
+
+    .continue-btn {
+      margin-top: 30px;
+      height: 50px;
+      border-radius: 10px;
+      font-weight: 600;
+      --background: #5a6cf3;
+    }
+
+    .back-icon {
+      font-size: 22px;
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      color: #000;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .container {
+      padding: 60px 80px;
+      h2 {
+        font-size: 26px;
+      }
+      .option {
+        width: 80%;
+      }
+    }
+  }
+}
